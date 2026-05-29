@@ -27,19 +27,6 @@ I will continue to do my best to become an engineer who **leads trends** in the 
 ✅ High interest in the latest trends and technologies
 ```
 
-## 🏆 Featured Projects
-
-| Project | Description | Highlight |
-|---|---|---|
-| [🍳 VR Cooking Simulation](https://github.com/JaylenHan/VRCookingSimulation) | VR cooking-training sim for people with intellectual disabilities · Unity / Oculus Quest 2 | 🥈 Univ. academic fair **2nd place** |
-| [🌽 Kangnengui's School Conquest](https://github.com/JaylenHan/python-project) | Campus 2D turn-based RPG · Python / Tkinter / Pygame | 🏆 Kangnam Univ. **Outstanding Work** |
-| [🛡️ Malicious URL Detection Bot](https://github.com/JaylenHan/URL_DiscordBot) | Real-time phishing-URL detection Discord bot · ML + WHOIS | 🏅 KISIA AI Security **4th place** |
-| [🔐 Code Vulnerability Detection](https://github.com/JaylenHan/Vulnerability-analysis-) | Gemma-2b fine-tuning for code vulnerability detection · supply-chain security | LLM × Security |
-| [😇 Angel & Devil](https://github.com/JaylenHan/Angel-Devil) | Retro mobile vertical shooter · Unity / C# | 🎮 Solo game dev |
-| 💸 Jumoney *(private)* | All-in-one AI stock assistant · FastAPI / React / MongoDB / LLM — [live demo](https://jumoney.vercel.app) | 📱 Full-stack + mobile |
-
-> 📌 Most repositories include bilingual (🇰🇷/🇺🇸) READMEs and detailed `docs/`.
-
 ## 🛠️ Tech Stack
 
 ### 🤖 **AI & Data Engineering**
